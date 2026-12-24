@@ -11,7 +11,7 @@ jobs:
       contents: write
     steps:
       - name: Publish PyPi package
-        uses: code-specialist/pypi-poetry-publish@v1.1
+        uses: code-specialist/pypi-poetry-publish@34b27e560eecac2648e5c69094373530cca05bb5 # v1.1
         with:
           ACCESS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PUBLISH_REGISTRY_PASSWORD: ${{ secrets.PYPI_TOKEN }}
